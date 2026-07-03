@@ -2,6 +2,7 @@
 
 ML/AI Research Engineer, specialized in Data Science at CentraleSupélec. I work across LLMs, NLP, and computer vision, most recently on LLM-based code generation (RAG + reinforcement learning from execution feedback) during a research internship at CEA.
 
+
 ### Selected projects
 
 - **[sar-contrastive-learning](https://github.com/LazarePlissonArcos/sar-contrastive-learning)**: complex-valued deep learning + self-supervised contrastive learning for radar imagery. Research project at SONDRA Lab (CentraleSupélec).
@@ -11,6 +12,7 @@ ML/AI Research Engineer, specialized in Data Science at CentraleSupélec. I work
 - **[algo-tagger](https://github.com/LazarePlissonArcos/algo-tagger)**: multi-label NLP tagging of programming problems (TF-IDF → frozen embeddings → fine-tuned DistilRoBERTa).
   
 - **[tweetoscope](https://github.com/LazarePlissonArcos/tweetoscope)**: real-time hashtag pipeline with Kafka microservices, Docker/Kubernetes, GitLab CI/CD.
+
 
 
 📫 [LinkedIn](https://linkedin.com/in/lazare-plisson-arcos) · lazarepa@protonmail.com
